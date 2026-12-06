@@ -7,7 +7,7 @@ namespace AlfredAncient
     {
         public AlfredAncientMod(ModContentPack pack) : base(pack)
         {
-            new Harmony("AlfredAncientMod").PatchAll();
+            new Harmony("AlfredAncientMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
 }
